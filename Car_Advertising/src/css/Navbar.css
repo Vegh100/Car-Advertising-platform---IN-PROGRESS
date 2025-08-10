@@ -1,0 +1,51 @@
+.navbar {
+  position: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background-color: #e5e5e5;
+  position: relative;
+  height: 90px;
+}
+.nav-left {
+  flex: 1;
+}
+.menu-button {
+  font-size: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.nav-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+}
+.MainLogo {
+  height: 130px;
+  width: auto;
+}
+.nav-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+.login-button,
+.logout-button {
+  padding: 8px 16px;
+  background-color: white;
+  border-radius: 9999px;
+  border: 1px solid lightgray;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+.login-button:hover,
+.logout-button:hover {
+  background-color: #d4d4d4;
+}

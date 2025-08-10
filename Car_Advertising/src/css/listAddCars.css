@@ -1,0 +1,54 @@
+.addedCarList {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+.car-card {
+  background-color: #f9fafb;
+  border: 1px solid #d1d5db;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+.car-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.3rem;
+}
+.car-card p {
+  color: #374151;
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+.car-image {
+  max-width: 100%;
+  height: auto;
+  margin: 0.5rem 0;
+  border-radius: 4px;
+}
+.delete-button {
+  margin-top: 0.8rem;
+}
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.checkbox-label {
+  font-size: 0.9rem;
+  color: #1f2937;
+}
+.search-input-wrapper {
+  display: flex;
+  justify-content: center;
+}
+.search-input {
+  padding: 0.5rem 1rem;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+  width: 100%;
+  max-width: 300px;
+}

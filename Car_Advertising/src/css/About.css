@@ -1,0 +1,83 @@
+.top {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 10px;
+  color: #333;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.top h1 {
+  font-size: 2.5rem;
+  color: #3f4a55;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  font-weight: 700;
+}
+.FirstDescription {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #555;
+}
+.top h2 {
+  font-size: 2rem;
+  color: #293c43;
+  margin: 2rem 0 1.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+.SecondDescription h3 {
+  font-size: 1.5rem;
+  color: #43616c;
+  margin: 1.5rem 0 1rem;
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #eee;
+}
+.FirstList,
+.SecondList {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  margin: 0.5rem 0;
+  transition: all 0.3s ease;
+}
+.FirstList:hover,
+.SecondList:hover {
+  background-color: #e9ecef;
+  transform: translateX(5px);
+}
+.MuiListItemText-primary {
+  font-weight: 600 !important;
+  color: #486f64 !important;
+  font-size: 1.1rem !important;
+}
+.MuiListItemText-secondary {
+  color: #555 !important;
+  font-size: 1rem !important;
+  line-height: 1.5 !important;
+}
+@media (max-width: 768px) {
+  .top {
+    padding: 1rem;
+  }
+
+  .top h1 {
+    font-size: 2rem;
+  }
+
+  .top h2 {
+    font-size: 1.7rem;
+  }
+
+  .SecondDescription h3 {
+    font-size: 1.3rem;
+  }
+
+  .MuiListItemText-primary {
+    font-size: 1rem !important;
+  }
+
+  .MuiListItemText-secondary {
+    font-size: 0.9rem !important;
+  }
+}

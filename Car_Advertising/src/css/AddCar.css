@@ -1,0 +1,74 @@
+.add-car-button {
+  padding: 8px 16px;
+  background-color: white;
+  border-radius: 9999px;
+  border: 1px solid lightgray;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+.add-car-button:hover {
+  background-color: #d4d4d4;
+}
+.add-car-form {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+.add-car-form h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1.2rem;
+  text-align: center;
+  color: #1f2937;
+}
+.add-car-form label {
+  display: block;
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+  color: #374151;
+}
+.add-car-form input[type="text"],
+.add-car-form input[type="date"],
+.add-car-form input[type="file"] {
+  width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+.add-car-button {
+  margin-top: 1.5rem;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.4rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.add-car-button:hover {
+  background-color: #1d4ed8;
+}
+.add-car-list {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  background-color: #f3f4f6;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+.add-car-list h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  color: #111827;
+}
